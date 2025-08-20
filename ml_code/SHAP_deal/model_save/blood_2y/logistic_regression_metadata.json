@@ -1,0 +1,57 @@
+{
+  "training_data_shape": [
+    700,
+    22
+  ],
+  "label_distribution": {
+    "0": 468,
+    "1": 232
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.896763772758539,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "f1_based": 0.6221052631578947,
+    "dca_based": 0.1,
+    "precision_based": 0.8242105263157896,
+    "recall_based": 0.1,
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:50:55.992983",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "logistic_regression",
+  "model_type": "<class 'sklearn.linear_model._logistic.LogisticRegression'>",
+  "save_path": "SHAP_deal/model_save/blood_2y\\logistic_regression_model.pkl",
+  "save_time": "2025-08-15T16:50:55.992983",
+  "model_config": {
+    "random_state": 42,
+    "max_iter": 500,
+    "solver": "liblinear",
+    "C": 0.1,
+    "class_weight": "balanced"
+  },
+  "performance": {
+    "accuracy_mean": 0.8699999999999999,
+    "accuracy_std": 0.021380899352993955,
+    "f1_mean": 0.8257013778484366,
+    "f1_std": 0.01950246399621052,
+    "precision_mean": 0.7506155660377358,
+    "precision_std": 0.05060407850814945,
+    "recall_mean": 0.922386679000925,
+    "recall_std": 0.029242143998651906,
+    "roc_auc_mean": 0.9418603841524675,
+    "roc_auc_std": 0.016252388083219205,
+    "specificity_mean": 0.8439945092656144,
+    "specificity_std": 0.04617098584768576
+  }
+}

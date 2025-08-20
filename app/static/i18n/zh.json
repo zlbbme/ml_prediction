@@ -1,0 +1,14 @@
+{
+    "title": "医疗预后预测计算器",
+    "header": "医疗预后预测计算器",
+    "task_selection_label": "选择预测任务:",
+    "feature_input_header": "请输入特征值",
+    "submit_button": "开始预测",
+    "reset_button": "重置",
+    "prediction_result_header": "预测结果",
+    "error_incomplete_form": "请填写所有必填项。",
+    "error_server": "服务器错误，请稍后再试。",
+    "result_prefix": "根据您的目前状况，您2年内可能患肝性脑病的概率为",
+    "result_suffix": "%。",
+    "language_switch": "English"
+}

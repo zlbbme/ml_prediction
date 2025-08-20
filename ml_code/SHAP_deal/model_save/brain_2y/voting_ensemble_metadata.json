@@ -1,0 +1,50 @@
+{
+  "training_data_shape": [
+    692,
+    26
+  ],
+  "label_distribution": {
+    "0": 402,
+    "1": 290
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.8090731744222068,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:48:56.911582",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "voting_ensemble",
+  "model_type": "<class 'sklearn.ensemble._voting.VotingClassifier'>",
+  "save_path": "SHAP_deal/model_save/brain_2y\\voting_ensemble_model.pkl",
+  "save_time": "2025-08-15T16:48:57.050896",
+  "model_config": {
+    "voting": "soft",
+    "n_jobs": -1
+  },
+  "performance": {
+    "accuracy_mean": 0.8294755499947867,
+    "accuracy_std": 0.0074569104560269946,
+    "f1_mean": 0.804996547707811,
+    "f1_std": 0.011263562847182962,
+    "precision_mean": 0.7734316689292768,
+    "precision_std": 0.019589459458305106,
+    "recall_mean": 0.8413793103448276,
+    "recall_std": 0.03991667897513871,
+    "roc_auc_mean": 0.9165841847594722,
+    "roc_auc_std": 0.00880534094633423,
+    "specificity_mean": 0.8208024691358025,
+    "specificity_std": 0.028575380221861582
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "training_data_shape": [
+    700,
+    22
+  ],
+  "label_distribution": {
+    "0": 468,
+    "1": 232
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.896763772758539,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "f1_based": 0.5042105263157894,
+    "dca_based": 0.10842105263157895,
+    "precision_based": 0.7989473684210526,
+    "recall_based": 0.1,
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:50:55.997580",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "svm",
+  "model_type": "<class 'sklearn.svm._classes.SVC'>",
+  "save_path": "SHAP_deal/model_save/blood_2y\\svm_model.pkl",
+  "save_time": "2025-08-15T16:50:55.999086",
+  "model_config": {
+    "kernel": "rbf",
+    "random_state": 42,
+    "probability": true,
+    "C": 10.0,
+    "gamma": "auto",
+    "class_weight": "balanced"
+  },
+  "performance": {
+    "accuracy_mean": 0.9342857142857144,
+    "accuracy_std": 0.02762725657973388,
+    "f1_mean": 0.9061956992767286,
+    "f1_std": 0.036927393274883265,
+    "precision_mean": 0.8699671964581907,
+    "precision_std": 0.05875178138898183,
+    "recall_mean": 0.9480111008325623,
+    "recall_std": 0.029545215696545692,
+    "roc_auc_mean": 0.9760884485691266,
+    "roc_auc_std": 0.011495612545665538,
+    "specificity_mean": 0.9273164035689773,
+    "specificity_std": 0.037329156704143024
+  }
+}

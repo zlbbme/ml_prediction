@@ -1,0 +1,163 @@
+{
+  "saved_models": [
+    "xgboost",
+    "random_forest",
+    "logistic_regression",
+    "svm",
+    "voting_ensemble"
+  ],
+  "total_models": 5,
+  "save_time": "2025-08-15T16:50:56.144896",
+  "supported_algorithms": [
+    "xgboost",
+    "random_forest",
+    "logistic_regression",
+    "svm",
+    "voting_ensemble"
+  ],
+  "model_configs": {
+    "xgboost": {
+      "n_estimators": 500,
+      "max_depth": 5,
+      "learning_rate": 0.01,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "colsample_bylevel": 0.8,
+      "colsample_bynode": 0.8,
+      "reg_alpha": 0.5,
+      "reg_lambda": 3,
+      "min_child_weight": 3,
+      "gamma": 0.1,
+      "random_state": 42,
+      "scale_pos_weight": 3.5,
+      "verbosity": 0,
+      "objective": "binary:logistic",
+      "eval_metric": "logloss",
+      "enable_categorical": false
+    },
+    "random_forest": {
+      "n_estimators": 200,
+      "max_depth": 8,
+      "min_samples_split": 5,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "random_state": 42,
+      "n_jobs": -1,
+      "class_weight": "balanced"
+    },
+    "logistic_regression": {
+      "random_state": 42,
+      "max_iter": 500,
+      "solver": "liblinear",
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "svm": {
+      "kernel": "rbf",
+      "random_state": 42,
+      "probability": true,
+      "C": 10.0,
+      "gamma": "auto",
+      "class_weight": "balanced"
+    }
+  },
+  "model_performance": {
+    "xgboost": {
+      "accuracy_mean": 0.9142857142857144,
+      "accuracy_std": 0.02166535841157586,
+      "f1_mean": 0.8815859880530503,
+      "f1_std": 0.026866484874530316,
+      "precision_mean": 0.8205134381208247,
+      "precision_std": 0.053124065875011464,
+      "recall_mean": 0.9566142460684551,
+      "recall_std": 0.03643223419840182,
+      "roc_auc_mean": 0.9708085902141587,
+      "roc_auc_std": 0.010103133903644703,
+      "specificity_mean": 0.8931594600777855,
+      "specificity_std": 0.03934820135804314
+    },
+    "random_forest": {
+      "accuracy_mean": 0.9285714285714286,
+      "accuracy_std": 0.009035079029052533,
+      "f1_mean": 0.8979281575293804,
+      "f1_std": 0.01234929145444805,
+      "precision_mean": 0.8553674067506012,
+      "precision_std": 0.034319487402957344,
+      "recall_mean": 0.9480111008325626,
+      "recall_std": 0.040361658016639976,
+      "roc_auc_mean": 0.9724941064128197,
+      "roc_auc_std": 0.011669703565175216,
+      "specificity_mean": 0.9187600091512239,
+      "specificity_std": 0.025975455471012782
+    },
+    "logistic_regression": {
+      "accuracy_mean": 0.8699999999999999,
+      "accuracy_std": 0.021380899352993955,
+      "f1_mean": 0.8257013778484366,
+      "f1_std": 0.01950246399621052,
+      "precision_mean": 0.7506155660377358,
+      "precision_std": 0.05060407850814945,
+      "recall_mean": 0.922386679000925,
+      "recall_std": 0.029242143998651906,
+      "roc_auc_mean": 0.9418603841524675,
+      "roc_auc_std": 0.016252388083219205,
+      "specificity_mean": 0.8439945092656144,
+      "specificity_std": 0.04617098584768576
+    },
+    "svm": {
+      "accuracy_mean": 0.9342857142857144,
+      "accuracy_std": 0.02762725657973388,
+      "f1_mean": 0.9061956992767286,
+      "f1_std": 0.036927393274883265,
+      "precision_mean": 0.8699671964581907,
+      "precision_std": 0.05875178138898183,
+      "recall_mean": 0.9480111008325623,
+      "recall_std": 0.029545215696545692,
+      "roc_auc_mean": 0.9760884485691266,
+      "roc_auc_std": 0.011495612545665538,
+      "specificity_mean": 0.9273164035689773,
+      "specificity_std": 0.037329156704143024
+    },
+    "voting_ensemble": {
+      "accuracy_mean": 0.9228571428571429,
+      "accuracy_std": 0.015252968931473295,
+      "f1_mean": 0.8920319288628488,
+      "f1_std": 0.017501977918876827,
+      "precision_mean": 0.8385495277142914,
+      "precision_std": 0.044936294197441835,
+      "recall_mean": 0.9566142460684551,
+      "recall_std": 0.03643223419840182,
+      "roc_auc_mean": 0.978150955407677,
+      "roc_auc_std": 0.014381424197918498,
+      "specificity_mean": 0.9059025394646534,
+      "specificity_std": 0.03499749487232546
+    }
+  },
+  "training_data_shape": [
+    700,
+    22
+  ],
+  "label_distribution": {
+    "0": 468,
+    "1": 232
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.896763772758539,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "threshold_optimization_enabled": true,
+  "threshold_optimization_summary": {
+    "total_models_optimized": 5,
+    "optimization_method": "cross_validation_based",
+    "optimization_time": "2025-08-15T16:50:56.144896"
+  },
+  "best_model": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.896763772758539,
+    "selection_method": "medical_comprehensive_scoring"
+  }
+}

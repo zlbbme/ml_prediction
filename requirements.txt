@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+gunicorn
+pandas
+scikit-learn
+openpyxl
+joblib
+python-multipart
+jinja2

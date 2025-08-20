@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ t.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>{{ t.header }}</h1>
+            <div class="controls">
+                <select id="task-select" class="control-element">
+                    {% for name, config in tasks.items() %}
+                    <option value="{{ name }}" {% if loop.first %}selected{% endif %}>{{ config['display_name_' + lang] }}</option>
+                    {% endfor %}
+                </select>
+                <a href="?lang={{ 'en' if lang == 'zh' else 'zh' }}" class="lang-switch">{{ t.language_switch }}</a>
+            </div>
+        </header>
+
+        <main>
+            <div id="form-container" class="card">
+                <h2>{{ t.feature_input_header }}</h2>
+                <form id="prediction-form">
+                    <!-- Feature inputs will be dynamically inserted here -->
+                </form>
+                <div class="form-actions">
+                    <button type="submit" form="prediction-form" id="submit-btn" class="btn btn-primary">{{ t.submit_button }}</button>
+                    <button type="reset" form="prediction-form" id="reset-btn" class="btn btn-secondary">{{ t.reset_button }}</button>
+                </div>
+            </div>
+
+            <div id="result-container" class="card" style="display: none;">
+                <h2>{{ t.prediction_result_header }}</h2>
+                <div id="result-content">
+                    <!-- Prediction result will be displayed here -->
+                </div>
+            </div>
+
+            <div id="error-container" class="card error" style="display: none;">
+                <!-- Error messages will be displayed here -->
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Medical Prognosis Calculator. For research purposes only.</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', path='/js/main.js') }}"></script>
+</body>
+</html>

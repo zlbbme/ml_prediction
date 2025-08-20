@@ -1,0 +1,58 @@
+{
+  "training_data_shape": [
+    692,
+    26
+  ],
+  "label_distribution": {
+    "0": 402,
+    "1": 290
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.8090731744222068,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "f1_based": 0.3947368421052631,
+    "dca_based": 0.1,
+    "precision_based": 0.8578947368421053,
+    "recall_based": 0.1,
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:48:56.911582",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "svm",
+  "model_type": "<class 'sklearn.svm._classes.SVC'>",
+  "save_path": "SHAP_deal/model_save/brain_2y\\svm_model.pkl",
+  "save_time": "2025-08-15T16:48:56.911582",
+  "model_config": {
+    "kernel": "rbf",
+    "random_state": 42,
+    "probability": true,
+    "C": 10.0,
+    "gamma": "auto",
+    "class_weight": "balanced"
+  },
+  "performance": {
+    "accuracy_mean": 0.8525701178187883,
+    "accuracy_std": 0.010227005119114972,
+    "f1_mean": 0.832187086277407,
+    "f1_std": 0.00951946467937134,
+    "precision_mean": 0.798283139211857,
+    "precision_std": 0.0329279996784554,
+    "recall_mean": 0.8724137931034482,
+    "recall_std": 0.041665675771015764,
+    "roc_auc_mean": 0.9133801617709665,
+    "roc_auc_std": 0.0035432567670723226,
+    "specificity_mean": 0.8380864197530864,
+    "specificity_std": 0.04017392362730908
+  }
+}

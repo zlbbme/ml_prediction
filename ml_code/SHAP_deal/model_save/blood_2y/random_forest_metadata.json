@@ -1,0 +1,60 @@
+{
+  "training_data_shape": [
+    700,
+    22
+  ],
+  "label_distribution": {
+    "0": 468,
+    "1": 232
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.896763772758539,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "f1_based": 0.5378947368421052,
+    "dca_based": 0.1,
+    "precision_based": 0.8747368421052633,
+    "recall_based": 0.1,
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:50:55.874017",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "random_forest",
+  "model_type": "<class 'sklearn.ensemble._forest.RandomForestClassifier'>",
+  "save_path": "SHAP_deal/model_save/blood_2y\\random_forest_model.pkl",
+  "save_time": "2025-08-15T16:50:55.992983",
+  "model_config": {
+    "n_estimators": 200,
+    "max_depth": 8,
+    "min_samples_split": 5,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "random_state": 42,
+    "n_jobs": -1,
+    "class_weight": "balanced"
+  },
+  "performance": {
+    "accuracy_mean": 0.9285714285714286,
+    "accuracy_std": 0.009035079029052533,
+    "f1_mean": 0.8979281575293804,
+    "f1_std": 0.01234929145444805,
+    "precision_mean": 0.8553674067506012,
+    "precision_std": 0.034319487402957344,
+    "recall_mean": 0.9480111008325626,
+    "recall_std": 0.040361658016639976,
+    "roc_auc_mean": 0.9724941064128197,
+    "roc_auc_std": 0.011669703565175216,
+    "specificity_mean": 0.9187600091512239,
+    "specificity_std": 0.025975455471012782
+  }
+}

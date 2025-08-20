@@ -1,0 +1,69 @@
+{
+  "training_data_shape": [
+    700,
+    22
+  ],
+  "label_distribution": {
+    "0": 468,
+    "1": 232
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.896763772758539,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "f1_based": 0.7147368421052632,
+    "dca_based": 0.1,
+    "precision_based": 0.8326315789473684,
+    "recall_based": 0.1,
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:50:55.861018",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "xgboost",
+  "model_type": "<class 'xgboost.sklearn.XGBClassifier'>",
+  "save_path": "SHAP_deal/model_save/blood_2y\\xgboost_model.pkl",
+  "save_time": "2025-08-15T16:50:55.869018",
+  "model_config": {
+    "n_estimators": 500,
+    "max_depth": 5,
+    "learning_rate": 0.01,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.8,
+    "colsample_bynode": 0.8,
+    "reg_alpha": 0.5,
+    "reg_lambda": 3,
+    "min_child_weight": 3,
+    "gamma": 0.1,
+    "random_state": 42,
+    "scale_pos_weight": 3.5,
+    "verbosity": 0,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "enable_categorical": false
+  },
+  "performance": {
+    "accuracy_mean": 0.9142857142857144,
+    "accuracy_std": 0.02166535841157586,
+    "f1_mean": 0.8815859880530503,
+    "f1_std": 0.026866484874530316,
+    "precision_mean": 0.8205134381208247,
+    "precision_std": 0.053124065875011464,
+    "recall_mean": 0.9566142460684551,
+    "recall_std": 0.03643223419840182,
+    "roc_auc_mean": 0.9708085902141587,
+    "roc_auc_std": 0.010103133903644703,
+    "specificity_mean": 0.8931594600777855,
+    "specificity_std": 0.03934820135804314
+  }
+}

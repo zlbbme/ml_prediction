@@ -1,0 +1,69 @@
+{
+  "training_data_shape": [
+    692,
+    26
+  ],
+  "label_distribution": {
+    "0": 402,
+    "1": 290
+  },
+  "cv_folds": 5,
+  "best_model_info": {
+    "name": "voting_ensemble",
+    "medical_comprehensive_score": 0.8090731744222068,
+    "selection_method": "medical_comprehensive_scoring"
+  },
+  "cost_optimization_enabled": true,
+  "cost_optimization_results": true,
+  "optimal_thresholds": {
+    "f1_based": 0.5463157894736842,
+    "dca_based": 0.1,
+    "precision_based": 0.883157894736842,
+    "recall_based": 0.1,
+    "default": 0.5
+  },
+  "threshold_optimization_results": {
+    "optimization_data": "cross_validation",
+    "optimization_method": "cv_based_multi_objective",
+    "optimization_time": "2025-08-15T16:48:56.780481",
+    "cv_folds": 5,
+    "optimization_strategy": "cross_validation_average"
+  },
+  "model_name": "xgboost",
+  "model_type": "<class 'xgboost.sklearn.XGBClassifier'>",
+  "save_path": "SHAP_deal/model_save/brain_2y\\xgboost_model.pkl",
+  "save_time": "2025-08-15T16:48:56.790475",
+  "model_config": {
+    "n_estimators": 500,
+    "max_depth": 5,
+    "learning_rate": 0.01,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "colsample_bylevel": 0.8,
+    "colsample_bynode": 0.8,
+    "reg_alpha": 0.5,
+    "reg_lambda": 3,
+    "min_child_weight": 3,
+    "gamma": 0.1,
+    "random_state": 42,
+    "scale_pos_weight": 2.0,
+    "verbosity": 0,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "enable_categorical": false
+  },
+  "performance": {
+    "accuracy_mean": 0.799155458242102,
+    "accuracy_std": 0.011142524857492899,
+    "f1_mean": 0.7743184794596084,
+    "f1_std": 0.01744226953350202,
+    "precision_mean": 0.7312304644508034,
+    "precision_std": 0.012036482544193287,
+    "recall_mean": 0.8241379310344827,
+    "recall_std": 0.039916678975138724,
+    "roc_auc_mean": 0.9026952958705833,
+    "roc_auc_std": 0.01542371168206813,
+    "specificity_mean": 0.7811419753086419,
+    "specificity_std": 0.018052099489850624
+  }
+}

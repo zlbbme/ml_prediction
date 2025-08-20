@@ -1,0 +1,30 @@
+{
+  "xgboost": {
+    "algorithm": "xgboost",
+    "best_weight": 3.5,
+    "best_f1_mean": 0.8920908422031356,
+    "best_f1_std": 0.017705551754449378,
+    "weight_param": "scale_pos_weight"
+  },
+  "random_forest": {
+    "algorithm": "random_forest",
+    "best_weight": "balanced",
+    "best_f1_mean": 0.8935557478659207,
+    "best_f1_std": 0.005327294987295403,
+    "weight_param": "class_weight"
+  },
+  "logistic_regression": {
+    "algorithm": "logistic_regression",
+    "best_weight": "balanced",
+    "best_f1_mean": 0.8131815210423766,
+    "best_f1_std": 0.03139465479048415,
+    "weight_param": "class_weight"
+  },
+  "svm": {
+    "algorithm": "svm",
+    "best_weight": "balanced",
+    "best_f1_mean": 0.8894770489707199,
+    "best_f1_std": 0.020848116631974247,
+    "weight_param": "class_weight"
+  }
+}

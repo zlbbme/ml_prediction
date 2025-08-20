@@ -1,0 +1,14 @@
+{
+    "title": "Medical Prognosis Calculator",
+    "header": "Medical Prognosis Calculator",
+    "task_selection_label": "Select Prediction Task:",
+    "feature_input_header": "Please Input Features",
+    "submit_button": "Predict",
+    "reset_button": "Reset",
+    "prediction_result_header": "Prediction Result",
+    "error_incomplete_form": "Please fill in all required fields.",
+    "error_server": "Server error, please try again later.",
+    "result_prefix": "Based on your current status, the probability of developing hepatic encephalopathy within 2 years is",
+    "result_suffix": "%.",
+    "language_switch": "中文"
+}
